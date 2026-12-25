@@ -1,0 +1,382 @@
+<!DOCTYPE html><html lang="en"><head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="anonymous">
+    <link rel="stylesheet" as="style" onload="this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Roboto Mono:wght@400;700&amp;display=swap">
+
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="description" content="Play Nichess, a free and open source game like chess where pieces have special abilities and health points.">
+    <meta property="og:title" content="Nichess">
+    <meta property="og:description" content="Play Nichess, a free and open source game like chess where pieces have special abilities and health points.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.nichess.org/">
+    <meta property="og:image" content="https://www.nichess.org/pwa-512x512.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" sizes="180x180">
+    <title>Nichess</title>
+    <script type="module" crossorigin="" src="/assets/index-Bj7f33ri.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-BxXx_ddH.css">
+  <link rel="manifest" href="/manifest.webmanifest"><style id="vuetify-theme-stylesheet">:root {
+      color-scheme: dark;
+    }
+    :root {
+      --v-theme-background: 18,18,18;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 33,33,33;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 241,243,246;
+      --v-theme-surface-bright-overlay-multiplier: 2;
+      --v-theme-surface-light: 66,66,66;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 200,200,200;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 0,0,0;
+      --v-theme-primary: 139,181,255;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 39,124,193;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 84,182,178;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 72,169,166;
+      --v-theme-secondary-darken-1-overlay-multiplier: 2;
+      --v-theme-error: 239,83,80;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 139,181,255;
+      --v-theme-info-overlay-multiplier: 2;
+      --v-theme-success: 102,187,106;
+      --v-theme-success-overlay-multiplier: 2;
+      --v-theme-warning: 255,183,77;
+      --v-theme-warning-overlay-multiplier: 2;
+      --v-theme-on-background: 255,255,255;
+      --v-theme-on-surface: 255,255,255;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 255,255,255;
+      --v-theme-on-primary: 0,0,0;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 0,0,0;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 0,0,0;
+      --v-border-color: 255, 255, 255;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 1;
+      --v-medium-emphasis-opacity: 0.7;
+      --v-disabled-opacity: 0.5;
+      --v-idle-opacity: 0.1;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.16;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 66, 66, 66;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 52, 52, 52;
+      --v-theme-on-code: 204, 204, 204;
+    }
+    .v-theme--light {
+      color-scheme: normal;
+      --v-theme-background: 255,255,255;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 255,255,255;
+      --v-theme-surface-bright-overlay-multiplier: 1;
+      --v-theme-surface-light: 238,238,238;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 24,103,192;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 31,85,146;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 72,169,166;
+      --v-theme-secondary-overlay-multiplier: 1;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 0,0,0;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 238, 238, 238;
+      --v-theme-on-kbd: 0, 0, 0;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--dark {
+      color-scheme: dark;
+      --v-theme-background: 18,18,18;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 33,33,33;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-bright: 241,243,246;
+      --v-theme-surface-bright-overlay-multiplier: 2;
+      --v-theme-surface-light: 66,66,66;
+      --v-theme-surface-light-overlay-multiplier: 1;
+      --v-theme-surface-variant: 200,200,200;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 0,0,0;
+      --v-theme-primary: 139,181,255;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 39,124,193;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 84,182,178;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 72,169,166;
+      --v-theme-secondary-darken-1-overlay-multiplier: 2;
+      --v-theme-error: 239,83,80;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 139,181,255;
+      --v-theme-info-overlay-multiplier: 2;
+      --v-theme-success: 102,187,106;
+      --v-theme-success-overlay-multiplier: 2;
+      --v-theme-warning: 255,183,77;
+      --v-theme-warning-overlay-multiplier: 2;
+      --v-theme-on-background: 255,255,255;
+      --v-theme-on-surface: 255,255,255;
+      --v-theme-on-surface-bright: 0,0,0;
+      --v-theme-on-surface-light: 255,255,255;
+      --v-theme-on-primary: 0,0,0;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 255,255,255;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 0,0,0;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 0,0,0;
+      --v-border-color: 255, 255, 255;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 1;
+      --v-medium-emphasis-opacity: 0.7;
+      --v-disabled-opacity: 0.5;
+      --v-idle-opacity: 0.1;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.16;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 66, 66, 66;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 52, 52, 52;
+      --v-theme-on-code: 204, 204, 204;
+    }
+    .bg-background {
+      --v-theme-overlay-multiplier: var(--v-theme-background-overlay-multiplier);
+      background-color: rgb(var(--v-theme-background)) !important;
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .bg-surface {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface)) !important;
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .bg-surface-bright {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-bright-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-bright)) !important;
+      color: rgb(var(--v-theme-on-surface-bright)) !important;
+    }
+    .bg-surface-light {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-light-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-light)) !important;
+      color: rgb(var(--v-theme-on-surface-light)) !important;
+    }
+    .bg-surface-variant {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-variant-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-variant)) !important;
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .bg-primary {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary)) !important;
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .bg-primary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .bg-secondary {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary)) !important;
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .bg-secondary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .bg-error {
+      --v-theme-overlay-multiplier: var(--v-theme-error-overlay-multiplier);
+      background-color: rgb(var(--v-theme-error)) !important;
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .bg-info {
+      --v-theme-overlay-multiplier: var(--v-theme-info-overlay-multiplier);
+      background-color: rgb(var(--v-theme-info)) !important;
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .bg-success {
+      --v-theme-overlay-multiplier: var(--v-theme-success-overlay-multiplier);
+      background-color: rgb(var(--v-theme-success)) !important;
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .bg-warning {
+      --v-theme-overlay-multiplier: var(--v-theme-warning-overlay-multiplier);
+      background-color: rgb(var(--v-theme-warning)) !important;
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+    .text-background {
+      color: rgb(var(--v-theme-background)) !important;
+    }
+    .border-background {
+      --v-border-color: var(--v-theme-background);
+    }
+    .text-surface {
+      color: rgb(var(--v-theme-surface)) !important;
+    }
+    .border-surface {
+      --v-border-color: var(--v-theme-surface);
+    }
+    .text-surface-bright {
+      color: rgb(var(--v-theme-surface-bright)) !important;
+    }
+    .border-surface-bright {
+      --v-border-color: var(--v-theme-surface-bright);
+    }
+    .text-surface-light {
+      color: rgb(var(--v-theme-surface-light)) !important;
+    }
+    .border-surface-light {
+      --v-border-color: var(--v-theme-surface-light);
+    }
+    .text-surface-variant {
+      color: rgb(var(--v-theme-surface-variant)) !important;
+    }
+    .border-surface-variant {
+      --v-border-color: var(--v-theme-surface-variant);
+    }
+    .on-surface-variant {
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .text-primary {
+      color: rgb(var(--v-theme-primary)) !important;
+    }
+    .border-primary {
+      --v-border-color: var(--v-theme-primary);
+    }
+    .text-primary-darken-1 {
+      color: rgb(var(--v-theme-primary-darken-1)) !important;
+    }
+    .border-primary-darken-1 {
+      --v-border-color: var(--v-theme-primary-darken-1);
+    }
+    .text-secondary {
+      color: rgb(var(--v-theme-secondary)) !important;
+    }
+    .border-secondary {
+      --v-border-color: var(--v-theme-secondary);
+    }
+    .text-secondary-darken-1 {
+      color: rgb(var(--v-theme-secondary-darken-1)) !important;
+    }
+    .border-secondary-darken-1 {
+      --v-border-color: var(--v-theme-secondary-darken-1);
+    }
+    .text-error {
+      color: rgb(var(--v-theme-error)) !important;
+    }
+    .border-error {
+      --v-border-color: var(--v-theme-error);
+    }
+    .text-info {
+      color: rgb(var(--v-theme-info)) !important;
+    }
+    .border-info {
+      --v-border-color: var(--v-theme-info);
+    }
+    .text-success {
+      color: rgb(var(--v-theme-success)) !important;
+    }
+    .border-success {
+      --v-border-color: var(--v-theme-success);
+    }
+    .text-warning {
+      color: rgb(var(--v-theme-warning)) !important;
+    }
+    .border-warning {
+      --v-border-color: var(--v-theme-warning);
+    }
+    .on-background {
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .on-surface {
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .on-surface-bright {
+      color: rgb(var(--v-theme-on-surface-bright)) !important;
+    }
+    .on-surface-light {
+      color: rgb(var(--v-theme-on-surface-light)) !important;
+    }
+    .on-primary {
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .on-primary-darken-1 {
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .on-secondary {
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .on-secondary-darken-1 {
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .on-error {
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .on-info {
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .on-success {
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .on-warning {
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+</style><link rel="modulepreload" as="script" crossorigin="" href="/assets/default-DJ6XZgsI.js"><link rel="stylesheet" crossorigin="" href="/assets/default-vDqa__t1.css"><link rel="modulepreload" as="script" crossorigin="" href="/assets/index-DeXW4Xdm.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/style-BxNcFZjx.js"><link rel="stylesheet" crossorigin="" href="/assets/style-B5sfm9Ba.css"><link rel="stylesheet" crossorigin="" href="/assets/index-B04wtOz3.css"><link rel="canonical" href="https://www.nichess.org/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Nichess"><meta name="twitter:description" content="Play Nichess, a free and open source game like chess where pieces have special abilities and health points."><meta name="twitter:image" content="https://www.nichess.org/pwa-512x512.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Nichess","url":"https://www.nichess.org/","description":"A free and open source game like chess where pieces have special abilities and health points.","potentialAction":{"@type":"SearchAction","target":"https://www.nichess.org/"}}</script></head>
+  <body>
+    <div id="app" data-v-app=""><div data-v-2bdd077c="" class="v-application v-theme--dark v-layout v-layout--full-height v-locale--is-ltr"><div class="v-application__wrap"><header data-v-2bdd077c="" class="v-toolbar v-toolbar--density-default bg-transparent elevation-0 v-theme--dark v-locale--is-ltr v-app-bar site-app-bar" app="" style="top: 0px; z-index: 1006; transform: translateY(0px); position: fixed; left: 0px; width: calc(100% + 0px);"><!----><div class="v-toolbar__content" style="height: 64px;"><!----><!----><div data-v-2bdd077c="" class="v-container v-locale--is-ltr nav-container d-flex align-center"><button data-v-2bdd077c="" type="button" class="v-btn v-btn--icon v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text mobile-menu-button d-sm-none v-app-bar-nav-icon" aria-expanded="false" aria-label="Open navigation"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator=""><i class="v-icon notranslate v-theme--dark v-icon--size-default" aria-hidden="true"><svg class="v-icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M3,6H21V8H3V6M3,11H21V13H3V11M3,16H21V18H3V16Z"></path></svg></i></span><!----><!----></button><a data-v-2bdd077c="" href="/" class="router-link-active router-link-exact-active brand-link" aria-current="page">Nichess</a><div data-v-2bdd077c="" class="desktop-nav d-none d-sm-flex ml-auto"><button data-v-2bdd077c="" type="button" class="v-btn v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text nav-link"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator="">Play</span><!----><!----></button><!----><!----><a data-v-2bdd077c="" href="/faq" class="v-btn v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text nav-link"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator="">FAQ</span><!----><!----></a><a data-v-2bdd077c="" href="/rules" class="v-btn v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text nav-link"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator="">Rules</span><!----><!----></a><a data-v-2bdd077c="" href="/tools" class="v-btn v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text nav-link"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator="">Tools</span><!----><!----></a><a data-v-2bdd077c="" href="/nostr" class="v-btn v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text nav-link"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator="">Nostr</span><!----><!----></a><a data-v-2bdd077c="" href="/donate" class="v-btn v-theme--dark v-btn--density-default v-btn--size-default v-btn--variant-text nav-link"><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!----><span class="v-btn__content" data-no-activator="">Donate</span><!----><!----></a></div></div><!----></div><!----></header><nav class="v-navigation-drawer v-navigation-drawer--top v-navigation-drawer--temporary v-theme--dark v-navigation-drawer--mobile mobile-drawer d-sm-none" data-v-2bdd077c="" style="top: 64px; z-index: 1004; transform: translateY(-256px); position: fixed; height: 256px; left: 0px; width: calc(100% + 0px);"><!----><!----><div class="v-navigation-drawer__content"><div data-v-2bdd077c="" class="v-list v-theme--dark bg-transparent v-list--density-default v-list--one-line mobile-nav-list" tabindex="0" role="list"><div data-v-2bdd077c="" tabindex="-2" class="v-list-item v-list-item--link v-theme--dark v-list-item--density-default v-list-item--one-line rounded-0 v-list-item--variant-text mobile-play-item" role="listitem"><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title">Play</div><!----><!----></div><!----></div><a data-v-2bdd077c="" href="/faq" tabindex="-2" class="v-list-item v-list-item--link v-theme--dark v-list-item--density-default v-list-item--one-line rounded-0 v-list-item--variant-text mobile-nav-item" role="link"><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title">FAQ</div><!----><!----></div><!----></a><a data-v-2bdd077c="" href="/rules" tabindex="-2" class="v-list-item v-list-item--link v-theme--dark v-list-item--density-default v-list-item--one-line rounded-0 v-list-item--variant-text mobile-nav-item" role="link"><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title">Rules</div><!----><!----></div><!----></a><a data-v-2bdd077c="" href="/tools" tabindex="-2" class="v-list-item v-list-item--link v-theme--dark v-list-item--density-default v-list-item--one-line rounded-0 v-list-item--variant-text mobile-nav-item" role="link"><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title">Tools</div><!----><!----></div><!----></a><a data-v-2bdd077c="" href="/nostr" tabindex="-2" class="v-list-item v-list-item--link v-theme--dark v-list-item--density-default v-list-item--one-line rounded-0 v-list-item--variant-text mobile-nav-item" role="link"><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title">Nostr</div><!----><!----></div><!----></a><a data-v-2bdd077c="" href="/donate" tabindex="-2" class="v-list-item v-list-item--link v-theme--dark v-list-item--density-default v-list-item--one-line rounded-0 v-list-item--variant-text mobile-nav-item" role="link"><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!----><div class="v-list-item__content" data-no-activator=""><div class="v-list-item-title">Donate</div><!----><!----></div><!----></a></div></div><!----></nav><!----><main data-v-2bdd077c="" class="v-main" style="--v-layout-left: 0px; --v-layout-right: 0px; --v-layout-top: 64px; --v-layout-bottom: 0px;"><main data-v-dc94e4bc="" class="home-page"><!----><!----><section data-v-dc94e4bc="" aria-labelledby="home-title" class="hero"><div data-v-dc94e4bc="" class="hero-copy"><img data-v-dc94e4bc="" alt="" class="hero-logo" height="112" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20viewBox='67%2068%20264%20264'%20width='1024'%20height='1024'%20role='img'%20aria-labelledby='title'%3e%3ctitle%20id='title'%3eNichess%20—%20a%20bronze%20serif%20N%20with%20a%20green%20ivy%20leaf%3c/title%3e%3cdefs%3e%3cpath%20id='ivy'%20d='M128%20180%20C113%20182%2096%20173%2086%20155%20Q94%20151%20101%20147%20Q104%20146%20104.5%20142%20Q106%20128%20112%20114%20Q125%20120%20135%20131%20Q137.5%20134%20141%20131.5%20Q162%20117%20192%20114%20Q190%20145%20176%20165%20Q173.5%20168.5%20176.5%20171.5%20Q187%20182%20194%20196%20Q181%20202%20164%20203%20Q161%20203%20160%20206%20Q156%20215%20150%20222%20Q131%20212%20128%20188%20Q127.5%20184%20128%20180Z'/%3e%3cmask%20id='clearance'%20maskUnits='userSpaceOnUse'%20x='67'%20y='68'%20width='264'%20height='264'%3e%3crect%20x='67'%20y='68'%20width='264'%20height='264'%20fill='white'/%3e%3cg%20stroke='black'%20stroke-width='4.67'%20stroke-linejoin='round'%3e%3cuse%20xlink:href='%23ivy'/%3e%3c/g%3e%3c!--%20Conceal%20the%20sliver%20of%20the%20left%20upright%20behind%20the%20ivy%20stem.%20--%3e%3cpath%20fill='black'%20d='M114%20176H129L114%20196Z'/%3e%3c/mask%3e%3c/defs%3e%3cpath%20fill='%23906943'%20mask='url(%23clearance)'%20d='M98%2095H150%20Q155%2095%20158%2099L265%20235V136%20C265%20111%20261%20103%20245%20100V95H311V100C294%20103%20290%20111%20290%20136V305H282%20Q269%20305%20259%20292L143%20145V264C143%20289%20147%20297%20165%20300V305H98V300%20C115%20297%20119%20289%20119%20264V130C119%20115%20112%20104%2098%20100Z'/%3e%3cpath%20fill='%23365C40'%20d='M132%20173%20C109%20189%2097%20216%20119%20238%20V227%20C107%20211%20118%20192%20135%20180Z'/%3e%3cuse%20xlink:href='%23ivy'%20fill='%23365C40'/%3e%3cpath%20fill='%23D7E4C6'%20d='M101%20160%20C111.65%20162.48%20121.5%20165.06%20129.49%20170.61%20Q129.94%20170.92%20129.8%20170.39%20C126.35%20157.54%20123.07%20144.02%20116.5%20131%20C123.27%20144.3%20130.08%20156.78%20133.61%20169.93%20Q133.78%20170.55%20134.2%20170.06%20C147.42%20154.61%20163.71%20140.98%20180%20126%20C163.75%20141.12%20150.64%20157.91%20137.38%20173.42%20Q136.96%20173.91%20137.6%20174.02%20C152.18%20176.55%20166.26%20182.93%20181%20190%20C166.31%20183.06%20151.26%20179.94%20136.76%20177.43%20Q136.12%20177.32%20136.44%20177.88%20C141.44%20186.57%20144.37%20196.65%20148%20207%20C144.08%20196.34%20138.21%20187.18%20133.03%20178.17%20Q131.89%20176.18%20130%20174.86%20C121.44%20168.91%20112.24%20163.05%20101%20160Z'/%3e%3c/svg%3e" width="112"><h1 data-v-dc94e4bc="" id="home-title">Welcome to Nichess</h1><p data-v-dc94e4bc="">Chess with health points.</p><div data-v-dc94e4bc="" class="hero-actions"><button data-v-dc94e4bc="" aria-haspopup="dialog" class="site-link" type="button"> Play against AI </button><a data-v-dc94e4bc="" href="/rules" class="site-link">Read the rules</a></div></div><div data-v-dc94e4bc="" aria-label="Nichess midgame position with health points shown for each piece" class="position" role="img"><section data-v-dc94e4bc="" class="main-wrap"><div class="main-board"><!----><div class="cg-wrap orientation-white"><cg-container style="width: 416px; height: 416px;"><cg-board style="font-size: 20px;"><piece class="white rook" style="transform: translate(0px, 364px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">60</div></piece><piece class="white rook" style="transform: translate(260px, 364px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">60</div></piece><piece class="white king" style="transform: translate(364px, 364px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="white pawn" style="transform: translate(104px, 312px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="white pawn" style="transform: translate(260px, 312px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="white pawn" style="transform: translate(312px, 312px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="white pawn" style="transform: translate(364px, 312px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="black pawn" style="transform: translate(52px, 52px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="black pawn" style="transform: translate(260px, 52px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="black rook" style="transform: translate(104px, 0px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">60</div></piece><piece class="black rook" style="transform: translate(260px, 0px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">60</div></piece><piece class="black king" style="transform: translate(312px, 0px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="black knight" style="transform: translate(104px, 260px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="white bishop" style="transform: translate(156px, 260px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="black pawn" style="transform: translate(52px, 208px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="black bishop" style="transform: translate(104px, 156px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="black pawn" style="transform: translate(156px, 156px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="white pawn" style="transform: translate(208px, 156px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="white knight" style="transform: translate(312px, 156px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">60</div></piece><piece class="white queen" style="transform: translate(364px, 156px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="black pawn" style="transform: translate(0px, 104px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece><piece class="black queen" style="transform: translate(52px, 104px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="black bishop" style="transform: translate(208px, 104px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">10</div></piece><piece class="black pawn" style="transform: translate(312px, 104px);"><div class="cg-health-points" style="position: absolute; box-sizing: border-box; display: block; border: 0px; background: transparent; font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: 0px; text-align: center; box-shadow: none; pointer-events: none; left: 3%; top: 4%; color: rgb(242, 201, 76); font-size: 0.94em; font-weight: 900; text-shadow: rgba(70, 45, 0, 0.76) 0px -0.032em 0px, rgba(70, 45, 0, 0.76) -0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0.032em 0px 0px, rgba(70, 45, 0, 0.76) 0px 0.032em 0px, rgba(65, 42, 0, 0.68) 0px 0.052em 0.038em; -webkit-font-smoothing: antialiased;">30</div></piece></cg-board><svg class="cg-shapes" viewBox="-4 -4 8 8" preserveAspectRatio="xMidYMid slice"><defs><filter id="cg-filter-blur"><feGaussianBlur stdDeviation="0.022"></feGaussianBlur></filter></defs><g></g></svg><svg class="cg-custom-svgs" viewBox="-3.5 -3.5 8 8" preserveAspectRatio="xMidYMid slice"><g></g></svg><cg-auto-pieces></cg-auto-pieces><piece class="ghost" style="visibility: hidden;"></piece></cg-container></div></div></section></div></section><section data-v-dc94e4bc="" aria-label="Nichess links and information" class="info-grid"><article data-v-dc94e4bc=""><h2 data-v-dc94e4bc="">Peer-to-peer</h2><p data-v-dc94e4bc=""> Play against a friend via <a data-v-dc94e4bc="" href="/nostr" class="site-link">Nostr</a> or <a data-v-dc94e4bc="" href="/urbit" class="site-link">Urbit</a>. </p></article><article data-v-dc94e4bc=""><h2 data-v-dc94e4bc="">AI games</h2><p data-v-dc94e4bc=""><a class="site-link" href="https://youtube.com/playlist?list=PLN0TnHkszmgQSnFrvF_ANIzX8GmDD5GFR" data-v-dc94e4bc="">Watch our AI</a> play against itself on YouTube. </p></article><article data-v-dc94e4bc=""><h2 data-v-dc94e4bc="">Free &amp; open source</h2><p data-v-dc94e4bc=""> Find the source code and AI models on <a class="site-link" href="https://github.com/nichessgame" data-v-dc94e4bc="">GitHub</a>. </p></article><article data-v-dc94e4bc=""><h2 data-v-dc94e4bc="">Social</h2><p data-v-dc94e4bc=""> Follow us on <a class="site-link" href="https://www.x.com/nichessgame" data-v-dc94e4bc="">X</a> and <a class="site-link" href="https://www.youtube.com/@nichessgame" data-v-dc94e4bc="">YouTube</a>.<br data-v-dc94e4bc=""><a class="site-link" href="mailto:contact@nichess.org" data-v-dc94e4bc="">contact@nichess.org</a></p></article></section></main></main></div></div></div>
+  
+
+</body></html>
